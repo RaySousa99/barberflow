@@ -82,6 +82,17 @@ const Footer = () => {
             </p>
           </div>
         </div>
+        <div className="max-w-6xl mx-auto mt-10 pt-6 border-t border-zinc-800 flex flex-wrap items-center justify-center gap-x-4 gap-y-3 text-sm text-zinc-400">
+          <span>Sistema desenvolvido por <b className="text-white">Ray Sousa</b></span>
+          <a
+            href="https://raysousa99.github.io/portfolio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center h-10 px-4 rounded-full border border-zinc-700 bg-zinc-900 text-white font-semibold hover:border-primary hover:text-primary transition-all"
+          >
+            Ver portfólio →
+          </a>
+        </div>
       </footer>
   );
 };

@@ -177,6 +177,10 @@ export default function LoginPage() {
               Não tem uma conta? <Link href="/register" className="text-primary hover:text-primary/80 font-medium">Cadastre-se</Link>
             </p>
           </div>
+          <p className="text-center text-zinc-500 text-xs mt-6">
+            Sistema desenvolvido por <span className="text-zinc-300 font-medium">Ray Sousa</span> ·{" "}
+            <a href="https://raysousa99.github.io/portfolio/" target="_blank" rel="noopener noreferrer" className="text-primary hover:text-primary/80 font-medium">Ver portfólio →</a>
+          </p>
         </motion.div>
       </div>
     </div>
