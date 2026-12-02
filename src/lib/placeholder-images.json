@@ -1,0 +1,46 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-barber",
+      "description": "Stylish barbershop interior",
+      "imageUrl": "https://images.unsplash.com/photo-1727987837009-81e3a360ad4a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YmFyYmVyc2hvcCUyMGludGVyaW9yfGVufDB8fHx8MTc2ODkzMzc4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "barbershop interior"
+    },
+    {
+      "id": "service-haircut",
+      "description": "Man getting a haircut",
+      "imageUrl": "https://images.unsplash.com/photo-1654097800369-abc063d657c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYW4lMjBoYWlyY3V0fGVufDB8fHx8MTc2OTAwMzExN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man haircut"
+    },
+    {
+      "id": "service-shave",
+      "description": "Close up of a hot towel shave",
+      "imageUrl": "https://images.unsplash.com/photo-1733995471058-3d6ff2013de3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiYXJiZXIlMjBzaGF2ZXxlbnwwfHx8fDE3NjkwNDA1Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "barber shave"
+    },
+    {
+      "id": "service-beard",
+      "description": "Man with a well-groomed beard",
+      "imageUrl": "https://images.unsplash.com/photo-1653071163517-4ee6b192260d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFuJTIwYmVhcmR8ZW58MHx8fHwxNzY5MDMyMDI2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man beard"
+    },
+    {
+      "id": "product-pomade",
+      "description": "Jar of hair pomade",
+      "imageUrl": "https://images.unsplash.com/photo-1614587113639-67c78332bb39?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxoYWlyJTIwcG9tYWRlfGVufDB8fHx8MTc2ODkyOTQzMHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hair pomade"
+    },
+    {
+      "id": "product-oil",
+      "description": "Bottle of beard oil",
+      "imageUrl": "https://images.unsplash.com/photo-1673350963924-cb4267d9b6eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxiZWFyZCUyMG9pbHxlbnwwfHx8fDE3NjkwNDA1Mjl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "beard oil"
+    },
+    {
+      "id": "product-comb",
+      "description": "A stylish wooden comb",
+      "imageUrl": "https://images.unsplash.com/photo-1634082983637-c1382c567945?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b29kZW4lMjBjb21ifGVufDB8fHx8MTc2OTA0MDUyOXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wooden comb"
+    }
+  ]
+}
